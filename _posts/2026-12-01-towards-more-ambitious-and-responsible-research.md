@@ -91,5 +91,7 @@ greCAPTCHA is designed to assess the capacity to verify one’s research based o
 
 The system [was evaluated](https://arxiv.org/abs/2609.20481) quantitatively and qualitatively via a human-subject experiment involving 31 academic researchers. Each participant was asked to provide a paper to which they had significantly contributed; in parallel, each participant was provided with a random paper to mimic the setting where the author is not familiar with the paper. The system distinguished familiar from unfamiliar authors with an AUC of 0.9, rising to 0.934 when excluding multiple choice questions, and qualitative responses were generally supportive of its use.
 
+Authors will be asked to record their video when taking the assessment. Precise logistical details will be provided to authors when they are asked to take the interview. 
+
 We recognize that this is the first such deployment, which may face some difficulties initially as we roll it out. We will closely monitor the process, collect feedback, keep stress testing, and make continuous adjustments as we learn from the pilot. With the community's engagement and feedback, we are optimistic that this initiative can increase trust in published research and help science progress with a higher signal-to-noise ratio.
 
