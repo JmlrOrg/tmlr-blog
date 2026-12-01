@@ -45,7 +45,7 @@ The input will be collected as a text box in the submission form. It should be f
 
 *\<Author 2 name\>: \<Author 2's statement\>*
 
-     *⋮*
+     ⋮  
 
 *\<Last author name\>: \<Last author's statement\>"*
 
